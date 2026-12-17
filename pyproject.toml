@@ -7,7 +7,7 @@ name = "workflow_engine"
 version = "0.1.0"
 description = "Advances KutAI missions after each workflow step: artifact capture, finish gates, mission close."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["workflow-engine", "orchestration", "ai-agents", "kutai"]
 classifiers = [
